@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الخدمات - لوفينغ هومز | فندق الكلاب</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+                             <link rel="stylesheet" href="../css/style6.css"> 
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --light-blue: #87CEEB;
+            --light-blue-dark: #5CB8D9;
+            --gold: #D4AF37;
+            --gold-light: #F4D03F;
+            --gold-dark: #B8860B;
+            --white: #ffffff;
+            --dark: #1a1a2e;
+            --gray: #f5f5f5;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+            color: var(--white);
+        }
+
+        /* Header */
+        .header {
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0,0,0,0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            border: 3px solid var(--gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255,255,255,0.1);
+        }
+
+        .logo-icon i {
+            font-size: 1.8rem;
+            color: var(--gold);
+        }
+
+        .logo-text {
+            font-size: 1.8rem;
+            color: var(--white);
+        }
+
+        .logo-text span {
+            color: var(--gold);
+        }
+
+        .back-btn {
+            padding: 12px 25px;
+            background: linear-gradient(145deg, var(--gold), var(--gold-dark));
+            border: none;
+            border-radius: 25px;
+            color: var(--white);
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .back-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(212, 175, 55, 0.4);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 35vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                        url('../images/44.webp');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(135, 206, 235, 0.2), rgba(212, 175, 55, 0.2));
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: var(--white);
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: var(--gold);
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: var(--light-blue);
+        }
+
+        /* Main Content */
+        .content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 50px 5%;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .service-card {
+            background: linear-gradient(135deg, rgba(135, 206, 235, 0.1), rgba(212, 175, 55, 0.1));
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: 25px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.4s ease;
+            animation: fadeInUp 0.6s ease forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .service-card:nth-child(1) { animation-delay: 0.1s; }
+        .service-card:nth-child(2) { animation-delay: 0.15s; }
+        .service-card:nth-child(3) { animation-delay: 0.2s; }
+        .service-card:nth-child(4) { animation-delay: 0.25s; }
+        .service-card:nth-child(5) { animation-delay: 0.3s; }
+        .service-card:nth-child(6) { animation-delay: 0.35s; }
+        .service-card:nth-child(7) { animation-delay: 0.4s; }
+        .service-card:nth-child(8) { animation-delay: 0.45s; }
+        .service-card:nth-child(9) { animation-delay: 0.5s; }
+
+        .service-card:hover {
+            transform: translateY(-15px);
+            border-color: var(--gold);
+            box-shadow: 0 20px 50px rgba(212, 175, 55, 0.4);
+        }
+
+        .service-icon {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: linear-gradient(145deg, var(--gold), var(--gold-dark));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover .service-icon {
+            transform: scale(1.1) rotate(360deg);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.5);
+        }
+
+        .service-icon i {
+            font-size: 2.5rem;
+            color: var(--white);
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            font-size: 1.05rem;
+            color: var(--white);
+            line-height: 1.7;
+        }
+
+        .service-price {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 25px;
+            background: rgba(212, 175, 55, 0.2);
+            border-radius: 25px;
+            color: var(--gold);
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        /* Features Section */
+        .features-section {
+            margin-top: 60px;
+            background: linear-gradient(135deg, rgba(135, 206, 235, 0.1), rgba(212, 175, 55, 0.1));
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: 25px;
+            padding: 50px;
+        }
+
+        .features-section h2 {
+            font-size: 2rem;
+            color: var(--gold);
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+        }
+
+        .feature-item {
+            text-align: center;
+            padding: 25px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .feature-item:hover {
+            background: rgba(212, 175, 55, 0.15);
+            transform: translateY(-5px);
+        }
+
+        .feature-item i {
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-bottom: 15px;
+        }
+
+        .feature-item h4 {
+            font-size: 1.1rem;
+            color: var(--light-blue);
+            margin-bottom: 10px;
+        }
+
+        .feature-item p {
+            font-size: 0.9rem;
+            color: var(--white);
+        }
+
+        /* Booking CTA */
+        .booking-cta {
+            margin-top: 50px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            border-radius: 25px;
+            padding: 50px;
+            text-align: center;
+        }
+
+        .booking-cta h2 {
+            font-size: 2rem;
+            color: var(--white);
+            margin-bottom: 15px;
+        }
+
+        .booking-cta p {
+            font-size: 1.2rem;
+            color: var(--dark);
+            margin-bottom: 25px;
+        }
+
+        .booking-btn {
+            display: inline-block;
+            padding: 18px 50px;
+            background: var(--dark);
+            border: none;
+            border-radius: 30px;
+            color: var(--gold);
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .booking-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        /* Footer */
+        .footer {
+            background: rgba(0,0,0,0.3);
+            padding: 40px 30px;
+            text-align: center;
+            color: var(--light-blue);
+            margin-top: 40px;
+        }
+
+        .footer-logo {
+            font-size: 2rem;
+            color: var(--gold);
+            margin-bottom: 15px;
+        }
+
+        .footer p {
+            margin-bottom: 10px;
+        }
+
+        /* Glow Effects */
+        .glow-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+            overflow: hidden;
+        }
+
+        .glow-orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.3;
+            animation: float 10s infinite ease-in-out;
+        }
+
+        .glow-orb.blue {
+            width: 300px;
+            height: 300px;
+            background: var(--light-blue);
+            top: -100px;
+            right: -100px;
+        }
+
+        .glow-orb.gold {
+            width: 250px;
+            height: 250px;
+            background: var(--gold);
+            bottom: -50px;
+            left: -50px;
+            animation-delay: -5s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0); }
+            50% { transform: translate(30px, 30px); }
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .services-grid, .features-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .header {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .features-section {
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Glow Effects -->
+    <div class="glow-container">
+        <div class="glow-orb blue"></div>
+        <div class="glow-orb gold"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fas fa-paw"></i>
+            </div>
+            <div class="logo-text">لوفينغ <span>هومز</span></div>
+        </div>
+        <a href="0.html" class="back-btn">
+            <i class="fas fa-arrow-right"></i>
+            العودة للرئيسية
+        </a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>خدمات <span>الفندق</span></h1>
+            <p>نقدم لكم أفضل الخدمات لراحة كلبك العزيز</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="content">
+        <!-- Services Grid -->
+        <div class="services-grid">
+            <!-- Service 1 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-bed"></i>
+                </div>
+                <h3>الإقامة الفاخرة</h3>
+                <p>غرف خاصة ومجهزة بأحدث التسهيلات لراحة كلبك، مع أسرة مريحة ومناشف ناعمة.</p>
+                <span class="service-price">من 150 ريال/ليلة</span>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <h3>وجبات متكاملة</h3>
+                <p>وجبات مغذية ومتوازنة محضرة من أفضل المكونات الطازجة حسب احتياجات كلبك.</p>
+                <span class="service-price">مشمول</span>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-running"></i>
+                </div>
+                <h3>التمارين والنشاط</h3>
+                <p>أنشطة بدنية منتظمة ومتنوعة للحفاظ على صحة ونشاط كلبك طوال فترة الإقامة.</p>
+                <span class="service-price">مشمول</span>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-user-md"></i>
+                </div>
+                <h3>الرعاية الصحية</h3>
+                <p>فريق طبي متخصص لرعاية صحة كلبك، مع متابعة دورية وتضميد الجروح إذا لزم الأمر.</p>
+                <span class="service-price">مشمول</span>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-shower"></i>
+                </div>
+                <h3>العناية الشخصية</h3>
+                <p>استحمام، تمشيط، قصة شعر، وتقليم أظافر بمهنية عالية باستخدام منتجات آمنة.</p>
+                <span class="service-price">من 50 ريال</span>
+            </div>
+
+            <!-- Service 6 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-gamepad"></i>
+                </div>
+                <h3>الترفيه والأنشطة</h3>
+                <p>ألعاب تفاعلية، جلسات اللعب، وأنشطة ترفيهية متنوعة لإبقاء كلبك سعيداً.</p>
+                <span class="service-price">مشمول</span>
+            </div>
+
+            <!-- Service 7 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-video"></i>
+                </div>
+                <h3>المراقبة بالكاميرا</h3>
+                <p>شاهد كلبك في أي وقت من خلال خدمة البث المباشر بالكاميرات مراقبة.</p>
+                <span class="service-price">مشمول</span>
+            </div>
+
+            <!-- Service 8 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-paw"></i>
+                </div>
+                <h3>التدريب الأساسي</h3>
+                <p>جلسات تدريب بسيطة على الأوامر الأساسية بطريقة إيجابية وممتعة.</p>
+                <span class="service-price">من 100 ريال</span>
+            </div>
+
+            <!-- Service 9 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-car"></i>
+                </div>
+                <h3>خدمة النقل</h3>
+                <p>نقل كلبك من وإلى منزلك بسيارات مجهزة ومكيفة براحة تامة.</p>
+                <span class="service-price">من 75 ريال</span>
+            </div>
+        </div>
+
+        <!-- Features Section -->
+        <div class="features-section">
+            <h2><i class="fas fa-star"></i> مميزات خدماتنا</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-clock"></i>
+                    <h4>متاح 24/7</h4>
+                    <p>خدمة على مدار الساعة</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-user-tie"></i>
+                    <h4>فريق محترف</h4>
+                    <p>مدربين ومعالجين مؤهلين</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-leaf"></i>
+                    <h4>منتجات طبيعية</h4>
+                    <p>مواد آمنة للكلاب</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-heart"></i>
+                    <h4>حب ورعاية</h4>
+                    <p>كلبك في أيدٍ أمينة</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Booking CTA -->
+        <div class="booking-cta">
+            <h2>احجز الآن واستمتع بخدماتنا!</h2>
+            <p>كلبك يستحق أفضل رعاية - تواصل معنا لحجز موعد</p>
+            <a href="4.html" class="booking-btn">
+                <i class="fas fa-calendar-check"></i>
+                احجز الآن
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-logo">
+            <i class="fas fa-paw"></i> لوفينغ هومز
+        </div>
+        <p>فندقي الكلاب - حيث يشعر كلبك بالراحة والأمان</p>
+        <p>جميع الحقوق محفوظة © 2026 لوفينغ هومز</p>
+    </footer>
+
+    <!-- JavaScript Controls -->
+    <script src="../js/controls.js"></script>
+</body>
+</html>
+

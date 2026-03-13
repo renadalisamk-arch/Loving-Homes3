@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>احجز الآن - لوفينغ هومز | فندق الكلاب</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+                     <link rel="stylesheet" href="css/style4.css"> 
+
+</head>
+<body>
+    <!-- Glow Effects -->
+    <div class="glow-container">
+        <div class="glow-orb blue"></div>
+        <div class="glow-orb gold"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fas fa-paw"></i>
+            </div>
+            <div class="logo-text">لوفينغ <span>هومز</span></div>
+        </div>
+        <a href="index.html" class="back-btn">
+            <i class="fas fa-arrow-right"></i>
+            العودة للرئيسية
+        </a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>احجز <span>الآن</span></h1>
+            <p>احجز مكان لكلبك في فندقي المفضل</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="content">
+        <!-- Booking Form -->
+        <div class="booking-form">
+            <h2>
+                <i class="fas fa-calendar-check"></i>
+                نموذج الحجز
+            </h2>
+            
+            <form>
+                <!-- Owner Info -->
+                <div class="dog-info">
+                    <h3><i class="fas fa-user"></i> معلومات صاحب الكلب</h3>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label><i class="fas fa-user"></i> اسم صاحب الكلب</label>
+                            <input type="text" placeholder="أدخل اسمك الكامل" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-phone"></i> رقم الهاتف</label>
+                            <input type="tel" placeholder="أدخل رقم هاتفك" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-envelope"></i> البريد الإلكتروني</label>
+                            <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-map-marker-alt"></i> العنوان</label>
+                            <input type="text" placeholder="أدخل عنوانك">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dog Info -->
+                <div class="dog-info">
+                    <h3><i class="fas fa-dog"></i> معلومات الكلب</h3>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label><i class="fas fa-paw"></i> اسم الكلب</label>
+                            <input type="text" placeholder="أدخل اسم كلبك" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-weight"></i> الوزن (كجم)</label>
+                            <input type="number" placeholder="أدخل وزن الكلب">
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-dog"></i> نوع السلالة</label>
+                            <select>
+                                <option value="">اختر النوع</option>
+                                <option value="golden">جولدن ريتريفر</option>
+                                <option value="labrador">لابرادور</option>
+                                <option value="husky">هاكي</option>
+                                <option value="shepherd">كلب الراعي</option>
+                                <option value="poodle">بودل</option>
+                                <option value="bulldog">بولدوج</option>
+                                <option value="beagle">بيجل</option>
+                                <option value="other">أخرى</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-birthday-cake"></i> عمر الكلب</label>
+                            <select>
+                                <option value="">اختر العمر</option>
+                                <option value="puppy">جرو (أقل من سنة)</option>
+                                <option value="young">شباب (1-3 سنوات)</option>
+                                <option value="adult">بالغ (3-7 سنوات)</option>
+                                <option value="senior">كبير (أكثر من 7 سنوات)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Booking Details -->
+                <div class="dog-info">
+                    <h3><i class="fas fa-calendar-alt"></i> تفاصيل الحجز</h3>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label><i class="fas fa-sign-in-alt"></i> تاريخ الدخول</label>
+                            <input type="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-sign-out-alt"></i> تاريخ الخروج</label>
+                            <input type="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-clock"></i> وقت الدخول</label>
+                            <select>
+                                <option value="">اختر الوقت</option>
+                                <option value="morning">صباحاً (8:00 - 12:00)</option>
+                                <option value="afternoon">ظهراً (12:00 - 4:00)</option>
+                                <option value="evening">مساءً (4:00 - 8:00)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-bed"></i> نوع الغرفة</label>
+                            <select>
+                                <option value="">اختر نوع الغرفة</option>
+                                <option value="standard">غرفة قياسية</option>
+                                <option value="deluxe">غرفة ديلوكس</option>
+                                <option value="suite">جناح فاخر</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width">
+                            <label><i class="fas fa-comment"></i> ملاحظات خاصة</label>
+                            <textarea placeholder="أي ملاحظات خاصة بكلبك (حمية خاصة، أدوية، سلوكيات خاصة...)"></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i>
+                    تأكيد الحجز
+                </button>
+            </form>
+        </div>
+
+        <!-- Pricing Section -->
+        <div class="pricing-section">
+            <h2>
+                <i class="fas fa-tags"></i>
+                باقاتنا وأسعارنا
+            </h2>
+            
+            <div class="pricing-grid">
+                <!-- Basic Package -->
+                <div class="pricing-card">
+                    <h3>الباقة الأساسية</h3>
+                    <div class="price">40<span>دينار / يوم</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> غرفة خاصة</li>
+                        <li><i class="fas fa-check"></i> وجبتين يومياً</li>
+                        <li><i class="fas fa-check"></i> وقت لعب ساعة</li>
+                        <li><i class="fas fa-check"></i> تحديث يومي</li>
+                    </ul>
+                </div>
+
+                <!-- Standard Package -->
+                <div class="pricing-card popular">
+                    <h3>الباقة القياسية</h3>
+                    <div class="price">67<span>دينار / يوم</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> غرفة ديلوكس</li>
+                        <li><i class="fas fa-check"></i> 3 وجبات يومياً</li>
+                        <li><i class="fas fa-check"></i> وقت لعب ساعتين</li>
+                        <li><i class="fas fa-check"></i> مراقبة بالكاميرا</li>
+                        <li><i class="fas fa-check"></i> قصة شعر مجاني</li>
+                    </ul>
+                </div>
+
+                <!-- Premium Package -->
+                <div class="pricing-card">
+                    <h3>الباقة الذهبية</h3>
+                    <div class="price">107<span>دينار / يوم</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> جناح فاخر</li>
+                        <li><i class="fas fa-check"></i> وجبات متنوعة</li>
+                        <li><i class="fas fa-check"></i> وقت لعب غير محدود</li>
+                        <li><i class="fas fa-check"></i> جولات خاصة</li>
+                        <li><i class="fas fa-check"></i> حمام سباحة</li>
+                        <li><i class="fas fa-check"></i> تدريب شخصي</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Note Section -->
+        <div class="note-section">
+            <p>
+                <i class="fas fa-info-circle"></i>
+                ملاحظة: الأسعار تشمل الضرائب. يمكن إلغاء الحجز مجاناً قبل 48 ساعة من موعد الدخول. 
+                للحجوزات العاجلة يرجى الاتصال بنا مباشرة على رقم الهاتف.
+            </p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-logo">
+            <i class="fas fa-paw"></i> لوفينغ هومز
+        </div>
+        <p>فندقي الكلاب - حيث يشعر كلبك بالراحة والأمان</p>
+        <p>جميع الحقوق محفوظة © 2026 لوفينغ هومز</p>
+    </footer>
+
+    <!-- JavaScript Controls -->
+    <script src="controls.js"></script>
+</body>
+</html>
+

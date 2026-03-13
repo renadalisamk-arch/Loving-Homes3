@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آراء العملاء - لوفينغ هومز | فندق الكلاب</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+                         <link rel="stylesheet" href="css/style5.css"> 
+</head>
+<body>
+    <!-- Glow Effects -->
+    <div class="glow-container">
+        <div class="glow-orb blue"></div>
+        <div class="glow-orb gold"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fas fa-paw"></i>
+            </div>
+            <div class="logo-text">لوفينغ <span>هومز</span></div>
+        </div>
+        <a href="index.html" class="back-btn">
+            <i class="fas fa-arrow-right"></i>
+            العودة للرئيسية
+        </a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>آراء <span>العملاء</span></h1>
+            <p>شاهد ماذا يقول عملاؤنا عنا</p>
+        </div>
+    </section>
+
+    <!-- Overall Rating -->
+    <div class="overall-rating">
+        <span class="rating-number">4.9</span>
+        <div class="rating-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+        </div>
+        <p class="rating-count">بناءً على 200+ تقييم</p>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content">
+        <!-- Add Review Button -->
+        <button class="add-review-btn" onclick="toggleReviewForm()">
+            <i class="fas fa-plus-circle"></i>
+            أضف تقييمك
+        </button>
+
+        <!-- Add Review Form -->
+        <div class="add-review-form" id="reviewForm">
+            <h3><i class="fas fa-pen"></i> اكتب تقييمك</h3>
+            <form>
+                <div class="form-group">
+                    <label>اسمك</label>
+                    <input type="text" placeholder="أدخل اسمك" required>
+                </div>
+                <div class="form-group">
+                    <label>اسم كلبك</label>
+                    <input type="text" placeholder="أدخل اسم كلبك">
+                </div>
+                <div class="form-group">
+                    <label>التقييم</label>
+                    <div class="star-rating-input">
+                        <i class="fas fa-star" onclick="setRating(5)"></i>
+                        <i class="fas fa-star" onclick="setRating(4)"></i>
+                        <i class="fas fa-star" onclick="setRating(3)"></i>
+                        <i class="fas fa-star" onclick="setRating(2)"></i>
+                        <i class="fas fa-star" onclick="setRating(1)"></i>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>التقييم</label>
+                    <textarea placeholder="اكتب تجربتك مع فندقا..."></textarea>
+                </div>
+                <button type="submit" class="submit-review-btn">
+                    <i class="fas fa-paper-plane"></i>
+                    إرسال التقييم
+                </button>
+            </form>
+        </div>
+
+        <!-- Filter Section -->
+        <div class="filter-section">
+            <button class="filter-btn active">الكل</button>
+            <button class="filter-btn">5 نجوم</button>
+            <button class="filter-btn">4 نجوم</button>
+            <button class="filter-btn">3 نجوم</button>
+            <button class="filter-btn">أحدث</button>
+        </div>
+
+        <!-- Reviews Grid -->
+        <div class="reviews-grid">
+            <!-- Review 1 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">أ</div>
+                        <div>
+                            <div class="reviewer-name">أحمد محمد</div>
+                            <div class="reviewer-dog">كلبه: ماكس</div>
+                        </div>
+                    </div>
+                    <div class="review-date">15 يناير 2026</div>
+                </div>
+                <div class="review-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">
+                    تجربة رائعة جداً! ماكس استمتع كثيراً في الفندق. الفريق محترف جداً ومهتم بكل التفاصيل. أنصح الجميع بفندقا بشدة. شكراً لفريق لوفينغ هومز على الرعاية المميزة.
+                </p>
+                <span class="review-tag"><i class="fas fa-thumbs-up"></i> أنصح به</span>
+                <span class="review-tag"><i class="fas fa-dog"></i> راضٍ جداً</span>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">س</div>
+                        <div>
+                            <div class="reviewer-name">سارة علي</div>
+                            <div class="reviewer-dog">كلبها: لونا</div>
+                        </div>
+                    </div>
+                    <div class="review-date">10 يناير 2026</div>
+                </div>
+                <div class="review-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">
+                    أول مرة أترك لونا في فندق وكل شيء كان مثالي! الغرفة نظيفة ومجهزة بكل ما يلزم. الفريق يابعث لي صور وتحديثات يومياً عن لونا. هذا يشعرني بالأمان. Definitely coming back!
+                </p>
+                <span class="review-tag"><i class="fas fa-heart"></i> أفضل فندق</span>
+                <span class="review-tag"><i class="fas fa-camera"></i> متابعة مستمرة</span>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">خ</div>
+                        <div>
+                            <div class="reviewer-name">خالد عمر</div>
+                            <div class="reviewer-dog">كلبه: ركس</div>
+                        </div>
+                    </div>
+                    <div class="review-date">5 يناير 2026</div>
+                </div>
+                <div class="review-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <p class="review-text">
+                    خدمة ممتازة ورعاية على أعلى مستوى. ركس يبدو سعيداً جداً عند استلامه. فقط وقت اللعب يمكن أن يكون أطول قليلاً لكن总体اً تجربة مميزة. شكراً لوفينغ هومز!
+                </p>
+                <span class="review-tag"><i class="fas fa-star"></i> خدمة متميزة</span>
+            </div>
+
+            <!-- Review 4 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">ن</div>
+                        <div>
+                            <div class="reviewer-name">نورة يوسف</div>
+                            <div class="reviewer-dog">كلبها: جوسي</div>
+                        </div>
+                    </div>
+                    <div class="review-date">28 ديسمبر 2025</div>
+                </div>
+                <div class="review-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">
+                    جوسي تعشق هذا المكان! كل الموظفين لطفاء ومهتمون. أقدر كثيراً أن они تتعامل مع الكلاب بحب ورعاية. الفندق نظيف ومرتب والأنشطة ممتعة. أحبكم جميعاً! 💛
+                </p>
+                <span class="review-tag"><i class="fas fa-heart"></i> جوسي يحبكم</span>
+                <span class="review-tag"><i class="fas fa-home"></i> مثل البيت</span>
+            </div>
+
+            <!-- Review 5 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">ع</div>
+                        <div>
+                            <div class="reviewer-name">عمر سعيد</div>
+                            <div class="reviewer-dog">كلبه: بول</div>
+                        </div>
+                    </div>
+                    <div class="review-date">20 ديسمبر 2025</div>
+                </div>
+                <div class="review-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">
+                    أنصح كل أصحاب الكلاب بتجربة هذا الفندق! بول كان خائفاً في البداية لكن الموظفين جعلوه يشعر بالراحة والأمان. الآن بول يتشوق للعودة! خدمة احترافية وسعر معقول مقابل الجودة.
+                </p>
+                <span class="review-tag"><i class="fas fa-thumbs-up"></i> أنصح به</span>
+                <span class="review-tag"><i class="fas fa-dollar-sign"></i> سعر مناسب</span>
+            </div>
+
+            <!-- Review 6 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">م</div>
+                        <div>
+                            <div class="reviewer-name">منى إبراهيم</div>
+                            <div class="reviewer-dog">كلبها: فوفو</div>
+                        </div>
+                    </div>
+                    <div class="review-date">15 ديسمبر 2025</div>
+                </div>
+                <div class="review-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">
+                    فوفو كانت تتعرض للعناية الخاصة جداً. الموظفون يتبعون كل التعليمات بدقة ويحتاطون لصحتها. الصور والفيديوهات التي يبعثونها تخليني أشعر بالأمان. Thank you Loving Homes!
+                </p>
+                <span class="review-tag"><i class="fas fa-user-md"></i> رعاية خاصة</span>
+                <span class="review-tag"><i class="fas fa-camera"></i> تحديثات مستمرة</span>
+            </div>
+
+            <!-- Review 7 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">ت</div>
+                        <div>
+                            <div class="reviewer-name">تامر حسني</div>
+                            <div class="reviewer-dog">كلبه: روكي</div>
+                        </div>
+                    </div>
+                    <div class="review-date">10 ديسمبر 2025</div>
+                </div>
+                <div class="review-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">
+                    روكي كلب خجول جداً لكن فادهم يعرفون يتعاملوا معه باحترام وصبر. الآن روكي يحب يروحة للفندق! هذا أفضل مكان لرعاية الكلاب في المنطقة. أنصح به بشدة لكل أصحاب الكلاب.
+                </p>
+                <span class="review-tag"><i class="fas fa-heart"></i>Excellent service</span>
+                <span class="review-tag"><i class="fas fa-thumbs-up"></i> أنصح به</span>
+            </div>
+
+            <!-- Review 8 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">ل</div>
+                        <div>
+                            <div class="reviewer-name">لمى أحمد</div>
+                            <div class="reviewer-dog">كلبها: داودي</div>
+                        </div>
+                    </div>
+                    <div class="review-date">5 ديسمبر 2025</div>
+                </div>
+                <div class="review-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <p class="review-text">
+                    داودي كان مريض ويحتاج أدوية منتظمة. فادهم كانوا يتابعون مع طبيب بيطري ويطلبو مني أطمن على كل detail.Service超出了我的预期! السعر معقول مقابل هذه الجودة.
+                </p>
+                <span class="review-tag"><i class="fas fa-user-md"></i> متابعة صحية</span>
+                <span class="review-tag"><i class="fas fa-dollar-sign"></i> سعر معقول</span>
+            </div>
+
+            <!-- Review 9 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">ب</div>
+                        <div>
+                            <div class="reviewer-name">بدر الشمري</div>
+                            <div class="reviewer-dog">كلبه: تشابلز</div>
+                        </div>
+                    </div>
+                    <div class="review-date">28 نوفمبر 2025</div>
+                </div>
+                <div class="review-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">
+                    تشابلز يحب الناس وكلب نشط جداً. فادهم أعطوه activities كثيره حتى يصرف طاقته.رجع营运 نشط وسعيد! شكراً لكل الفريق على المجهود الرائع. We will definitely come back!
+                </p>
+                <span class="review-tag"><i class="fas fa-running"></i> أنشطة كثيرة</span>
+                <span class="review-tag"><i class="fas fa-heart"></i> تشابلز سعيد</span>
+            </div>
+
+            <!-- Review 10 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">و</div>
+                        <div>
+                            <div class="reviewer-name">وسام جمال</div>
+                            <div class="reviewer-dog">كلبه: ساسا</div>
+                        </div>
+                    </div>
+                    <div class="review-date">20 نوفمبر 2025</div>
+                </div>
+                <div class="review-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">
+                    أول مرة أجرب فندق للكلاب وما راح تكون آخر مرة! ساسا عافت تأكل في البداية لكن food was amazing وفادهم يهتمون. أحب الشفافية والمتابعة اليومية. Thank you team!
+                </p>
+                <span class="review-tag"><i class="fas fa-utensils"></i> طعام ممتاز</span>
+                <span class="review-tag"><i class="fas fa-star"></i> أفضل تجربة</span>
+            </div>
+
+            <!-- Review 11 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">ص</div>
+                        <div>
+                            <div class="reviewer-name">صالح الغامدي</div>
+                            <div class="reviewer-dog">كلبه: هانتر</div>
+                        </div>
+                    </div>
+                    <div class="review-date">15 نوفمبر 2025</div>
+                </div>
+                <div class="review-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">
+                    هانتر كلب كبير في العمر (12 سنة) ومحتاج عناية خاصة. staff was incredibly patient ويتعاملوا معاه بحب. أحس إني في的家庭一样! شكراً لوفينغ هومز على كل شيء.
+                </p>
+                <span class="review-tag"><i class="fas fa-heart"></i> رعاية كبار</span>
+                <span class="review-tag"><i class="fas fa-home"></i> مثل البيت</span>
+            </div>
+
+            <!-- Review 12 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">ف</div>
+                        <div>
+                            <div class="reviewer-name">فاطمة الزهراني</div>
+                            <div class="reviewer-dog">كلبها: ووبي</div>
+                        </div>
+                    </div>
+                    <div class="review-date">10 نوفمبر 2025</div>
+                </div>
+                <div class="review-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">
+                    ووبي كلبة صغيرة وخايفة من الغرباء. لكن فادهم خلوها تتعود وتحب المكان في يومين! الآن تتjump excitement لما تسمع اسم الفندق. This is amazing! 👏
+                </p>
+                <span class="review-tag"><i class="fas fa-heart"></i> ووبي تحبكم</span>
+                <span class="review-tag"><i class="fas fa-magic"></i> سحرِي</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-logo">
+            <i class="fas fa-paw"></i> لوفينغ هومز
+        </div>
+        <p>فندقي الكلاب - حيث يشعر كلبك بالراحة والأمان</p>
+        <p>جميع الحقوق محفوظة © 2026 لوفينغ هومز</p>
+    </footer>
+
+    <!-- JavaScript Controls -->
+    <script src="controls.js"></script>
+</body>
+</html>
+
